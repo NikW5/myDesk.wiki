@@ -8,6 +8,6 @@ Initiales Mockup:
 <br>
 <img width="1200" height="500" alt="grafik" src="https://github.com/user-attachments/assets/db0d811b-f2ca-421a-af3a-bc90b4c00f66" />
 <br>
-<img width="1200" height="500" alt="grafik" src="https://github.com/user-attachments/assets/619cb881-2f1b-48d5-b9fc-2d0f2350bbb3" />
+<img width="1200" height="500" alt="grafik" src="https://github.com/user-attachments/assets/cadf1dbd-d166-4b56-a0a6-8562d836ff62" />
 <br>
 <img width="1200" height="500" alt="grafik" src="https://github.com/user-attachments/assets/f663efd6-abef-4690-beab-de7dd9e1017a" />
