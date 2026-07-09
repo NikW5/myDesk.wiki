@@ -4,7 +4,7 @@ Initiales Mockup:
 <br>
 <img width="1200" height="500" alt="grafik" src="https://github.com/user-attachments/assets/fce4d766-e7a6-4ddd-a34e-36ef8cfc7926" />
 <br>
-<img width="1200" height="500" alt="grafik" src="https://github.com/user-attachments/assets/acd9b6c9-931b-4e1e-9dca-f1e34ba7e14e" />
+<img width="1200" height="500" alt="grafik" src="https://github.com/user-attachments/assets/398af4ff-4aef-429f-a73f-fde10eaf9111" />
 <br>
 <img width="1200" height="500" alt="grafik" src="https://github.com/user-attachments/assets/ec45e570-9820-433d-a00f-ad608a254b20" />
 <br>
