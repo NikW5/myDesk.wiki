@@ -2,7 +2,7 @@ Welcome to the myDesk wiki!
 
 Initiales Mockup:
 <br>
-<img width="1200" height="500" alt="grafik" src="https://github.com/user-attachments/assets/422ef9b9-d666-416c-b048-dc3d48520701" />
+<img width="1200" height="500" alt="grafik" src="https://github.com/user-attachments/assets/fce4d766-e7a6-4ddd-a34e-36ef8cfc7926" />
 <br>
 <img width="1200" height="500" alt="grafik" src="https://github.com/user-attachments/assets/acd9b6c9-931b-4e1e-9dca-f1e34ba7e14e" />
 <br>
