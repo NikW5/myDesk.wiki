@@ -10,4 +10,4 @@ Initiales Mockup:
 <br>
 <img width="1200" height="500" alt="grafik" src="https://github.com/user-attachments/assets/619cb881-2f1b-48d5-b9fc-2d0f2350bbb3" />
 <br>
-<img width="1200" height="500" alt="grafik" src="https://github.com/user-attachments/assets/8fb8b430-bcf8-4553-80f5-7571205ac307" />
+<img width="1200" height="500" alt="grafik" src="https://github.com/user-attachments/assets/f663efd6-abef-4690-beab-de7dd9e1017a" />
